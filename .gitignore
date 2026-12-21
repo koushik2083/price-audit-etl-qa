@@ -1,0 +1,4 @@
+price_audit.db
+qa_errors.log
+__pycache__/
+*.pyc
